@@ -1,0 +1,970 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="favicon.png" type="image/png" />
+  <!-- ═══════════ SEO META TAGS ═══════════ -->
+  <title>La Kasita Rep. Colombia | Handcrafted Burgers & Fries · Santo Domingo, RD</title>
+  <meta name="description" content="Las mejores hamburguesas artesanales de Santo Domingo. La Kasita Rep. Colombia — Handcrafted Burgers & Fries en Plaza Argentina, Av. República de Colombia. Ordena por WhatsApp." />
+  <meta name="keywords" content="hamburguesas artesanales Santo Domingo, La Kasita, burgers República Dominicana, handcrafted burgers, fries, Plaza Argentina" />
+  <meta name="author" content="La Kasita Rep. Colombia" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:title" content="La Kasita Rep. Colombia | Handcrafted Burgers & Fries" />
+  <meta property="og:description" content="Las mejores hamburguesas artesanales de Santo Domingo. Ordena ahora por WhatsApp." />
+  <meta property="og:url" content="https://lakasitarepcolom.com" />
+
+  <!-- ═══════════ FONTS ═══════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:ital,wght@0,700;1,400&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════
+       FLOATING WHATSAPP BUTTON
+  ════════════════════════════════════════ -->
+  <a href="https://wa.me/18298253035?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Ordenar por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span class="wa-pulse"></span>
+  </a>
+
+  <!-- ════════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <span class="logo-la">LA</span>
+        <span class="logo-kasita">KASITA</span>
+        <span class="logo-tag">REP. COLOMBIA</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#menu" class="nav-link">Menú</a></li>
+        <li><a href="#premium" class="nav-link">Premium</a></li>
+        <li><a href="#galeria" class="nav-link">Galería</a></li>
+        <li><a href="#horario" class="nav-link">Horario</a></li>
+        <li><a href="#contacto" class="nav-link nav-cta">Ordenar</a></li>
+      </ul>
+
+      <button class="hamburger" id="hamburger" aria-label="Menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ════════════════════════════════════════
+       HERO SECTION
+  ════════════════════════════════════════ -->
+  <section class="hero" id="inicio">
+    <!-- Parallax layers -->
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-noise"></div>
+
+    <!-- Animated burger SVG background word -->
+    <div class="hero-bg-text" aria-hidden="true">BURGER</div>
+
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        Plaza Argentina · Santo Domingo, RD
+      </div>
+
+      <h1 class="hero-title reveal-up delay-1">
+        <span class="title-line line-craft">HANDCRAFTED</span>
+        <span class="title-line line-burgers">BURGERS</span>
+        <span class="title-line line-and">&amp; FRIES</span>
+      </h1>
+
+      <p class="hero-sub reveal-up delay-2">
+        Cada mordida cuenta una historia. Elaboradas con ingredientes premium,<br class="br-hide"/>
+        pasión artesanal y el sabor que Santo Domingo exige.
+      </p>
+
+      <div class="hero-actions reveal-up delay-3">
+        <a href="https://wa.me/18298253035?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" target="_blank" rel="noopener" class="btn btn-primary">
+          <i class="fab fa-whatsapp"></i>
+          Ordenar por WhatsApp
+        </a>
+        <a href="#menu" class="btn btn-outline">
+          Ver Menú
+          <i class="fas fa-arrow-down"></i>
+        </a>
+      </div>
+
+      <div class="hero-stats reveal-up delay-4">
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Artesanal</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">Fresh</span>
+          <span class="stat-label">Ingredientes</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">#1</span>
+          <span class="stat-label">En Santo Domingo</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       SOBRE NOSOTROS
+  ════════════════════════════════════════ -->
+  <section class="about" id="nosotros">
+    <div class="container">
+      <div class="about-grid">
+
+        <div class="about-visual">
+          <div class="about-img-wrapper reveal-left">
+            <!-- Visual artístico en lugar de imagen externa -->
+            <div class="about-art">
+              <div class="art-circle art-c1"></div>
+              <div class="art-circle art-c2"></div>
+              <div class="art-label">
+                <span class="art-year">EST.</span>
+                <span class="art-num">2022</span>
+              </div>
+              <div class="art-icon-burger">
+                <div class="bun top"></div>
+                <div class="lettuce"></div>
+                <div class="tomato"></div>
+                <div class="patty"></div>
+                <div class="cheese"></div>
+                <div class="patty p2"></div>
+                <div class="bun bottom"></div>
+              </div>
+            </div>
+            <div class="about-tag">Artesanal · Premium · Pasión</div>
+          </div>
+        </div>
+
+        <div class="about-content reveal-right">
+          <div class="section-label">Nuestra Historia</div>
+          <h2 class="section-title">Nacimos del amor<br/><em>por el sabor real</em></h2>
+          <p class="about-text">
+            La Kasita Rep. Colombia nació con una misión clara: romper con lo ordinario. Nos negamos a servir hamburguesas de línea de producción. Cada burger que sale de nuestra cocina es una obra maestra elaborada a mano, con carne fresca, panes brioche horneados diariamente y salsas secretas que han conquistado el paladar dominicano.
+          </p>
+          <p class="about-text">
+            Ubicados en el corazón de la Av. República de Colombia, somos el destino favorito de quienes saben lo que es una hamburguesa de verdad. Sin atajos, sin congelados — solo la experiencia más auténtica que puedas tener en Santo Domingo.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar">
+              <div class="pillar-icon"><i class="fas fa-fire"></i></div>
+              <div class="pillar-text">
+                <strong>Cocina en vivo</strong>
+                <span>Todo se prepara al momento</span>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon"><i class="fas fa-leaf"></i></div>
+              <div class="pillar-text">
+                <strong>Ingredientes frescos</strong>
+                <span>Seleccionados cada día</span>
+              </div>
+            </div>
+            <div class="pillar">
+              <div class="pillar-icon"><i class="fas fa-heart"></i></div>
+              <div class="pillar-text">
+                <strong>Recetas artesanales</strong>
+                <span>Creadas con pasión y técnica</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       MENÚ
+  ════════════════════════════════════════ -->
+  <section class="menu" id="menu">
+    <div class="container">
+
+      <div class="section-header centered">
+        <div class="section-label">Lo que amamos hacer</div>
+        <h2 class="section-title">Nuestro <em>Menú</em></h2>
+        <p class="section-sub">Cada item, una experiencia. Elige tu favorita.</p>
+      </div>
+
+      <!-- Tabs de categoría -->
+      <div class="menu-tabs" role="tablist">
+        <button class="tab-btn active" data-category="burgers" role="tab" aria-selected="true">
+          <i class="fas fa-hamburger"></i> Burgers
+        </button>
+        <button class="tab-btn" data-category="fries" role="tab" aria-selected="false">
+          <i class="fas fa-drumstick-bite"></i> Papas
+        </button>
+        <button class="tab-btn" data-category="combos" role="tab" aria-selected="false">
+          <i class="fas fa-box-open"></i> Combos
+        </button>
+        <button class="tab-btn" data-category="drinks" role="tab" aria-selected="false">
+          <i class="fas fa-glass-water"></i> Bebidas
+        </button>
+      </div>
+
+      <!-- Grid de items -->
+      <div class="menu-grid" id="menuGrid">
+
+        <!-- ── BURGERS ── -->
+        <article class="menu-card" data-category="burgers">
+          <div class="card-badge">Best Seller</div>
+          <div class="card-visual">
+            <img class="card-emoji" src="https://thumbs.dreamstime.com/b/doble-hamburguesa-con-queso-dos-patties-de-carne-lechuga-tomate-cebolla-pepinillos-y-fundido-sabrosa-jugosa-apilada-sobre-un-pan-424265907.jpg">
+            <div class="card-glow"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">La Kasita Classic</h3>
+            <p class="card-desc">Doble carne 100% res, queso americano fundido, lechuga, tomate, cebolla caramelizada y nuestra salsa secreta Kasita.</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 520</span>
+              <a href="https://wa.me/18298253035?text=Hola%2C%20quiero%20pedir%20una%20La%20Kasita%20Classic%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="burgers">
+          <div class="card-badge new">Nueva</div>
+          <div class="card-visual">
+            <img class="card-emoji" src="https://img.freepik.com/foto-gratis/deliciosa-presentacion-hamburguesas-veganas_23-2151910916.jpg?semt=ais_hybrid&w=740&q=80">
+            <div class="card-glow red"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Inferno Burger</h3>
+            <p class="card-desc">Carne de res, jalapeños frescos, salsa sriracha, queso pepper jack, encurtidos y mayo chipotle. Para los valientes.</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 580</span>
+              <a href="https://wa.me/18298253035?text=Quiero%20una%20Inferno%20Burger%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="burgers">
+          <div class="card-visual">
+            <img class="card-emoji" src="https://www.carniceriademadrid.es/wp-content/uploads/2022/09/smash-burger-que-es.jpg">
+            <div class="card-glow gold"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Golden Smash</h3>
+            <p class="card-desc">Smash burger prensada al estilo americano, doble queso cheddar, pepinillos, mostaza y ketchup artesanal. Crujiente por fuera, jugosa por dentro.</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 560</span>
+              <a href="https://wa.me/18298253035?text=Quiero%20una%20Golden%20Smash%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="burgers">
+          <div class="card-visual">
+            <img class="card-emoji" src="https://st2.depositphotos.com/2252541/11319/i/450/depositphotos_113196626-stock-photo-mushroom-swiss-burger.jpg">
+            <div class="card-glow"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Mushroom Swiss</h3>
+            <p class="card-desc">Carne angus, hongos salteados en mantequilla, queso suizo derretido, rúcula fresca y salsa de mostaza dijon. Elegancia en cada mordida.</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 610</span>
+              <a href="https://wa.me/18298253035?text=Quiero%20una%20Mushroom%20Swiss%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="burgers">
+          <div class="card-badge">Popular</div>
+          <div class="card-visual">
+            <img class="card-emoji" src="https://www.foodandwine.com/thmb/FruFDfmVzUgb6elux4DPifdmDb8=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/super-crispy-fried-chicken-sandwiches-2-FT-RECIPE0820-33643e5fe9d44932bdd0bb0d104d9a4b.jpg">
+            <div class="card-glow gold"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Crispy Chicken</h3>
+            <p class="card-desc">Pechuga de pollo empanizada y frita al momento, col morada encurtida, mayo de ajo asado y salsa de miel mostaza. Un clásico reinventado.</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 540</span>
+              <a href="https://wa.me/18298253035?text=Quiero%20una%20Crispy%20Chicken%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="burgers">
+          <div class="card-visual">
+            <img class="card-emoji" src="https://www.wisdomlib.org/uploads/recipes/1024x768_crop/boca-essentials-roasted-vegeta-13125.jpg">
+            <div class="card-glow"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">La Verde</h3>
+            <p class="card-desc">Hamburguesa vegetal artesanal de legumbres, aguacate fresco, tomate, lechuga romana, queso feta y aderezo de limón con hierbas.</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 530</span>
+              <a href="https://wa.me/18298253035?text=Quiero%20una%20La%20Verde%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── PAPAS ── -->
+        <article class="menu-card" data-category="fries" style="display:none;">
+          <div class="card-badge">Best Seller</div>
+          <div class="card-visual">
+            <img class="card-emoji" src="https://images.ctfassets.net/trvmqu12jq2l/6yfNkvLk2YiTvUyFm4sbI1/f64c178195bddda063c241225fb33a34/blog-hero-1208x1080-v157.02.01.jpg">
+            <div class="card-glow gold"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Kasita Fries</h3>
+            <p class="card-desc">Papas cortadas a mano, fritas dos veces hasta lograr el crujido perfecto, sazonadas con nuestra mezcla secreta de especias.</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 200</span>
+              <a href="https://wa.me/18298253035?text=Quiero%20unas%20Kasita%20Fries%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="fries" style="display:none;">
+          <div class="card-visual">
+            <img class="card-emoji" src="https://www.bidfood.co.uk/wp-content/uploads/2020/12/Vegan-Dirty-Chilli-Fries.jpg">
+            <div class="card-glow gold"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Cheese Fries</h3>
+            <p class="card-desc">Papas crujientes bañadas en queso cheddar fundido artesanal, tocino ahumado crujiente y cebollín fresco. Una experiencia de otro nivel.</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 290</span>
+              <a href="https://wa.me/18298253035?text=Quiero%20unas%20Cheese%20Fries%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="fries" style="display:none;">
+          <div class="card-badge new">Nueva</div>
+          <div class="card-visual">
+            <img class="card-emoji" src="https://www.dr-wills.com/cdn/shop/articles/Recipe-Q3-4.jpg?v=1759922740&width=1100">
+            <div class="card-glow red"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Loaded Fries</h3>
+            <p class="card-desc">Papas cargadas con queso, jalapeños, crema agria, pico de gallo y salsa BBQ artesanal. La ración definitiva para compartir (o no).</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 340</span>
+              <a href="https://wa.me/18298253035?text=Quiero%20unas%20Loaded%20Fries%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── COMBOS ── -->
+        <article class="menu-card" data-category="combos" style="display:none;">
+          <div class="card-badge">Valor</div>
+          <div class="card-visual">
+            <div class="card-emoji">🎯</div>
+            <div class="card-glow gold"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Combo Kasita</h3>
+            <p class="card-desc">La Kasita Classic + Kasita Fries + Bebida de tu elección. El combo icónico que lo tiene todo.</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 680</span>
+              <a href="https://wa.me/18298253035?text=Quiero%20el%20Combo%20Kasita%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="combos" style="display:none;">
+          <div class="card-badge">Popular</div>
+          <div class="card-visual">
+            <div class="card-emoji">👫</div>
+            <div class="card-glow"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Combo Dúo</h3>
+            <p class="card-desc">Dos burgers a elegir + Kasita Fries grandes + dos bebidas. Perfecto para compartir sin sacrificar nada.</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 1,150</span>
+              <a href="https://wa.me/18298253035?text=Quiero%20el%20Combo%20D%C3%BAo%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="combos" style="display:none;">
+          <div class="card-visual">
+            <div class="card-emoji">👨‍👩‍👧‍👦</div>
+            <div class="card-glow gold"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Combo Familiar</h3>
+            <p class="card-desc">4 burgers clásicas + 2 Kasita Fries grandes + 4 bebidas. La solución perfecta para toda la familia.</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 2,100</span>
+              <a href="https://wa.me/18298253035?text=Quiero%20el%20Combo%20Familiar%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── BEBIDAS ── -->
+        <article class="menu-card" data-category="drinks" style="display:none;">
+          <div class="card-visual">
+            <img class="card-emoji" src="https://cdn.shopify.com/s/files/1/0191/9978/files/Como-hacer-limonada.jpg?v=1753088533">
+            <div class="card-glow"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Limonada Kasita</h3>
+            <p class="card-desc">Limonada fresca exprimida al momento con menta, jengibre y un toque de jarabe artesanal. Refrescante y perfecta.</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 150</span>
+              <a href="https://wa.me/18298253035?text=Quiero%20una%20Limonada%20Kasita%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="drinks" style="display:none;">
+          <div class="card-visual">
+            <img class="card-emoji" src="https://plus.unsplash.com/premium_photo-1733342403779-a850e80de8f2?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y2VydmV6YSUyMGZyJUMzJUFEYXxlbnwwfHwwfHx8MA%3D%3D">
+            <div class="card-glow gold"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Cerveza fria</h3>
+            <p class="card-desc">Rubia, ligera y servida en el punto exacto de congelación. La nota amarga y efervescente que limpia tu paladar y resalta el sabor ahumado de nuestra carne Angus o el picante de la Spicy Burger.</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 120</span>
+              <a href="https://wa.me/18298253035?text=Quiero%20una%20cerveza%20fria%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="drinks" style="display:none;">
+          <div class="card-visual">
+            <img class="card-emoji" src="https://semillitas.com/wp-content/uploads/2025/07/11-Deben-ser-jugos-de-frutas-naturales-alternativa-a-sodas-en-los-ninos.jpg">
+            <div class="card-glow gold"></div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Jugo natural</h3>
+            <p class="card-desc">Fruta 100% real, seleccionada y exprimida al momento. Sin conservadores, solo el sabor puro de la naturaleza para equilibrar tu hamburguesa.</p>
+            <div class="card-footer">
+              <span class="card-price">RD$ 120</span>
+              <a href="https://wa.me/18298253035?text=Quiero%20un%20jugo%20natural%20%F0%9F%94%A5" target="_blank" class="card-order">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /menu-grid -->
+
+      <div class="menu-cta centered reveal-up">
+        <p>¿No encuentras lo que buscas? Escríbenos directo.</p>
+        <a href="https://wa.me/18298253035?text=Hola%2C%20tengo%20una%20consulta%20sobre%20el%20men%C3%BA" target="_blank" class="btn btn-primary">
+          <i class="fab fa-whatsapp"></i> Consultar Menú Completo
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       PREMIUM SECTION ⭐
+  ════════════════════════════════════════ -->
+  <section class="premium" id="premium">
+    <div class="premium-bg-pattern" aria-hidden="true"></div>
+    <div class="container">
+
+      <div class="section-header centered">
+        <div class="section-label gold">Exclusivo · Limitado · Elite</div>
+        <h2 class="section-title white">Experiencias <em>Premium</em></h2>
+        <p class="section-sub light">Para quienes saben que lo mejor siempre vale la pena</p>
+      </div>
+
+      <!-- EDICIONES LIMITADAS -->
+      <div class="premium-block">
+        <div class="premium-block-title">
+          <span class="fire-icon">🔥</span>
+          Ediciones Limitadas
+          <span class="badge-limited">TIEMPO LIMITADO</span>
+        </div>
+        <div class="premium-grid">
+
+          <div class="premium-card featured reveal-up">
+            <div class="pc-ribbon">Edición del Mes</div>
+            <div class="pc-header">
+              <img class="pc-icon" src="https://tvazteca.brightspotcdn.com/dims4/default/d1916b3/2147483647/strip/true/crop/1200x740+0+7/resize/1200x740!/format/jpg/quality/90/?url=http%3A%2F%2Ftv-azteca-brightspot.s3.amazonaws.com%2F4d%2Fb0%2F62ce1d8a43bb8e7090e8ab7747dd%2Fhamburguesa-mas-cara-del-mundo.jpg" alt="Icono de corona">
+              <div class="pc-timer" id="countdownTimer">
+                <i class="fas fa-clock"></i>
+                <span id="timerDisplay">Cargando...</span>
+              </div>
+            </div>
+            <h3 class="pc-name">La Reina Negra</h3>
+            <p class="pc-desc">Pan brioche negro de carbón, doble carne angus black, queso brie fundido, prosciutto crujiente, mermelada de cebolla roja y rúcula salvaje. Una joya negra gastronómica.</p>
+            <div class="pc-tags">
+              <span class="pc-tag">Angus Black</span>
+              <span class="pc-tag">Brie</span>
+              <span class="pc-tag">Prosciutto</span>
+            </div>
+            <div class="pc-footer">
+              <div class="pc-price">
+                <span class="price-old">RD$ 850</span>
+                <span class="price-new">RD$ 720</span>
+              </div>
+              <a href="https://wa.me/18298253035?text=Quiero%20LA%20REINA%20NEGRA%20%F0%9F%91%91%F0%9F%94%A5%20-%20Edici%C3%B3n%20Limitada" target="_blank" class="pc-btn">
+                <i class="fab fa-whatsapp"></i> ¡La quiero!
+              </a>
+            </div>
+          </div>
+
+          <div class="premium-card reveal-up delay-1">
+            <div class="pc-header">
+              <img class="pc-icon" src="https://buenprovecho.hn/wp-content/uploads/2020/05/Hamburguesa_pi%C3%B1a.jpg" alt="Icono de taco">
+            </div>
+            <h3 class="pc-name">Tropicana Smash</h3>
+            <p class="pc-desc">Smash burger crispy, queso gouda ahumado, piña a la plancha caramelizada, jalapeños, crema de coco y salsa de tamarindo. Un viaje tropical en cada mordida.</p>
+            <div class="pc-tags">
+              <span class="pc-tag">Gouda Ahumado</span>
+              <span class="pc-tag">Piña Grillada</span>
+            </div>
+            <div class="pc-footer">
+              <div class="pc-price">
+                <span class="price-old">RD$ 700</span>
+                <span class="price-new">RD$ 590</span>
+              </div>
+              <a href="https://wa.me/18298253035?text=Quiero%20la%20Tropicana%20Smash%20%F0%9F%94%A5" target="_blank" class="pc-btn">
+                <i class="fab fa-whatsapp"></i> Pedir
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- COMBOS ESPECIALES -->
+      <div class="premium-block">
+        <div class="premium-block-title">
+          <span class="fire-icon">⚡</span>
+          Combos Especiales Premium
+        </div>
+        <div class="premium-grid three">
+
+          <div class="premium-card dark reveal-up">
+            <img class="pc-icon-sm" src="rosita.png" alt="Icono de corona">
+            <h3 class="pc-name">GOLD EXPERIENCE</h3>
+            <p class="pc-desc">La Reina Negra + Loaded Fries + Limonada Premium + Postre Kasita. La experiencia completa para los que no aceptan menos.</p>
+            <ul class="pc-includes">
+              <li><i class="fas fa-check"></i> Burger Edición Limitada</li>
+              <li><i class="fas fa-check"></i> Loaded Fries</li>
+              <li><i class="fas fa-check"></i> Bebida Premium</li>
+              <li><i class="fas fa-check"></i> Postre del día</li>
+            </ul>
+            <div class="pc-footer">
+              <div class="pc-price">
+                <span class="price-old">RD$ 1,400</span>
+                <span class="price-new">RD$ 1,100</span>
+              </div>
+              <a href="https://wa.me/18298253035?text=Quiero%20el%20GOLD%20EXPERIENCE%20%F0%9F%94%A5%F0%9F%A5%87" target="_blank" class="pc-btn">
+                <i class="fab fa-whatsapp"></i> Activar
+              </a>
+            </div>
+          </div>
+
+          <div class="premium-card dark featured-dark reveal-up delay-1">
+            <div class="pc-ribbon gold">Más Pedido</div>
+            <img class="pc-icon-sm" src="kasita.png" alt="Icono de corona">
+            <h3 class="pc-name">KASITA PARTY BOX</h3>
+            <p class="pc-desc">6 burgers artesanales a elección + 3 Loaded Fries + 6 bebidas. Ideal para grupos, cumpleaños y celebraciones épicas.</p>
+            <ul class="pc-includes">
+              <li><i class="fas fa-check"></i> 6 Burgers a elegir</li>
+              <li><i class="fas fa-check"></i> 3 Fries grandes</li>
+              <li><i class="fas fa-check"></i> 6 Bebidas</li>
+              <li><i class="fas fa-check"></i> Salsas premium</li>
+            </ul>
+            <div class="pc-footer">
+              <div class="pc-price">
+                <span class="price-old">RD$ 4,500</span>
+                <span class="price-new">RD$ 3,600</span>
+              </div>
+              <a href="https://wa.me/18298253035?text=Quiero%20la%20KASITA%20PARTY%20BOX%20%F0%9F%8E%89%F0%9F%94%A5" target="_blank" class="pc-btn">
+                <i class="fab fa-whatsapp"></i> Reservar
+              </a>
+            </div>
+          </div>
+
+          <div class="premium-card dark reveal-up delay-2">
+            <div class="pc-icon-sm">💼</div>
+            <h3 class="pc-name">LUNCH EJECUTIVO</h3>
+            <p class="pc-desc">De Martes a Viernes de 12pm a 3pm. Burger + Papas + Bebida a precio especial. Rápido, delicioso y sin salir de tu oficina.</p>
+            <ul class="pc-includes">
+              <li><i class="fas fa-check"></i> Mar–Vie: 12pm–3pm</li>
+              <li><i class="fas fa-check"></i> Envío express</li>
+              <li><i class="fas fa-check"></i> Burger + Fries + Bebida</li>
+              <li><i class="fas fa-check"></i> Precio especial</li>
+            </ul>
+            <div class="pc-footer">
+              <div class="pc-price">
+                <span class="price-old">RD$ 750</span>
+                <span class="price-new">RD$ 580</span>
+              </div>
+              <a href="https://wa.me/18298253035?text=Quiero%20el%20LUNCH%20EJECUTIVO%20%F0%9F%92%BC%F0%9F%94%A5" target="_blank" class="pc-btn">
+                <i class="fab fa-whatsapp"></i> Pedir Ahora
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- OFERTAS EXCLUSIVAS + ESTRATEGIAS WA -->
+      <div class="premium-block">
+        <div class="premium-block-title">
+          <span class="fire-icon">💎</span>
+          Ofertas Exclusivas para Clientes VIP
+        </div>
+
+        <div class="offers-grid">
+
+          <div class="offer-card reveal-up">
+            <div class="offer-icon">📲</div>
+            <h4 class="offer-title">Únete al Club Kasita</h4>
+            <p class="offer-desc">Escríbenos "KASITA VIP" por WhatsApp y recibe acceso anticipado a ediciones limitadas, descuentos exclusivos y sorpresas mensuales.</p>
+            <a href="https://wa.me/18298253035?text=KASITA%20VIP%20%F0%9F%94%A5%20quiero%20unirme%20al%20club" target="_blank" class="offer-btn">
+              Unirme gratis <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="offer-card reveal-up delay-1">
+            <div class="offer-icon">🎂</div>
+            <h4 class="offer-title">Burger de Cumpleaños</h4>
+            <p class="offer-desc">En tu cumpleaños, una burger clásica es tuya sin costo. Solo muéstranos tu cédula por WhatsApp el día de tu celebración.</p>
+            <a href="https://wa.me/18298253035?text=Hola%2C%20hoy%20es%20mi%20cumplea%C3%B1os%20%F0%9F%8E%82%20quiero%20mi%20burger%20de%20regalo" target="_blank" class="offer-btn">
+              Reclamar <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="offer-card reveal-up delay-2">
+            <div class="offer-icon">📸</div>
+            <h4 class="offer-title">Comparte & Gana</h4>
+            <p class="offer-desc">Sube una foto con tu burger, etiquétanos en Instagram y envíanos el screenshot por WhatsApp. ¡Gana papas gratis en tu próximo pedido!</p>
+            <a href="https://wa.me/18298253035?text=Hola%2C%20aqu%C3%AD%20mi%20foto%20para%20las%20papas%20gratis%20%F0%9F%93%B8%F0%9F%94%A5" target="_blank" class="offer-btn">
+              Participar <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="offer-card reveal-up delay-3">
+            <div class="offer-icon">🎯</div>
+            <h4 class="offer-title">Martes de Smash</h4>
+            <p class="offer-desc">Todos los martes, nuestra Golden Smash tiene un precio especial exclusivo para pedidos por WhatsApp. ¡Solo para los que saben!</p>
+            <a href="https://wa.me/18298253035?text=Quiero%20aprovechar%20el%20Martes%20de%20Smash%20%F0%9F%94%A5" target="_blank" class="offer-btn">
+              Aprovechar <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- CTA URGENCY BANNER -->
+      <div class="urgency-banner reveal-up">
+        <div class="urgency-content">
+          <div class="urgency-icon">⏰</div>
+          <div class="urgency-text">
+            <strong>¡Las ediciones limitadas se agotan!</strong>
+            <span>Solo disponibles hasta fin de mes o mientras duren los ingredientes</span>
+          </div>
+          <a href="https://wa.me/18298253035?text=Hola%2C%20quiero%20asegurar%20mi%20pedido%20de%20edici%C3%B3n%20limitada%20%F0%9F%94%A5" target="_blank" class="btn btn-primary btn-glow">
+            <i class="fab fa-whatsapp"></i> Asegurar mi pedido
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       GALERÍA
+  ════════════════════════════════════════ -->
+  <section class="gallery" id="galeria">
+    <div class="container">
+
+      <div class="section-header centered">
+        <div class="section-label">Visual Experience</div>
+        <h2 class="section-title">Galería <em>Kasita</em></h2>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Visual cards con gradientes y emojis temáticos en lugar de imágenes externas -->
+        <div class="gallery-item gi-large reveal-up">
+          <div class="gi-visual gi-v1">
+            <img class="gi-emoji" src="la kasita.png" alt="Emoji de hamburguesa">
+            <div class="gi-label">La Kasita Classic</div>
+          </div>
+          <div class="gi-overlay">
+            <span>La Classic</span>
+          </div>
+        </div>
+
+        <div class="gallery-item reveal-up delay-1">
+          <div class="gi-visual gi-v2">
+            <img class="gi-emoji" src="picante.png" alt="Emoji de fuego">
+            <div class="gi-label">Inferno</div>
+          </div>
+          <div class="gi-overlay"><span>Inferno Burger</span></div>
+        </div>
+
+        <div class="gallery-item reveal-up delay-2">
+          <div class="gi-visual gi-v3">
+            <img class="gi-emoji" src="papas.png" alt="Emoji de hoja verde">
+            <div class="gi-label">Kasita Fries</div>
+          </div>
+          <div class="gi-overlay"><span>Kasita Fries</span></div>
+        </div>
+
+        <div class="gallery-item gi-tall reveal-up delay-1">
+          <div class="gi-visual gi-v4">
+            <img class="gi-emoji" src="con queso.png" alt="Emoji de queso">
+            <div class="gi-label">Cheese</div>
+          </div>
+          <div class="gi-overlay"><span>Cheese Fries</span></div>
+        </div>
+
+        <div class="gallery-item reveal-up delay-2">
+          <div class="gi-visual gi-v5">
+            <img class="gi-emoji" src="rosita.png" alt="Emoji de corona">
+            <div class="gi-label">Premium</div>
+          </div>
+          <div class="gi-overlay"><span>La Reina Negra</span></div>
+        </div>
+
+        <div class="gallery-item reveal-up delay-3">
+          <div class="gi-visual gi-v6">
+            <img class="gi-emoji" src="smash.png" alt="Emoji de smash">
+            <div class="gi-label">Smash</div>
+          </div>
+          <div class="gi-overlay"><span>Golden Smash</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       UBICACIÓN Y HORARIO
+  ════════════════════════════════════════ -->
+  <section class="location-hours" id="horario">
+    <div class="container">
+      <div class="lh-grid">
+
+        <!-- Horarios -->
+        <div class="hours-block reveal-left">
+          <div class="section-label">Estamos aquí para ti</div>
+          <h2 class="section-title">Horarios</h2>
+
+          <div class="schedule">
+            <div class="schedule-row closed">
+              <span class="day"><i class="fas fa-calendar-day"></i> Lunes</span>
+              <span class="hours">Cerrado</span>
+            </div>
+            <div class="schedule-row open">
+              <span class="day"><i class="fas fa-calendar-day"></i> Martes – Viernes</span>
+              <span class="hours">12:00 PM – 10:00 PM</span>
+            </div>
+            <div class="schedule-row open highlight">
+              <span class="day"><i class="fas fa-calendar-day"></i> Sábado – Domingo</span>
+              <span class="hours">12:00 PM – 10:00 PM</span>
+            </div>
+          </div>
+
+          <!-- Estado actual -->
+          <div class="status-box" id="statusBox">
+            <div class="status-dot" id="statusDot"></div>
+            <span id="statusText">Verificando...</span>
+          </div>
+        </div>
+
+        <!-- Mapa simulado -->
+        <div class="map-block reveal-right">
+          <div class="section-label">Encuéntranos</div>
+          <h2 class="section-title">Ubicación</h2>
+          <p class="map-address"><i class="fas fa-map-marker-alt"></i> Plaza Argentina, Av. República de Colombia, Santo Domingo, RD</p>
+
+          <div class="map-visual">
+            <div class="map-grid-bg"></div>
+            <div class="map-pin-container">
+              <div class="map-ring r1"></div>
+              <div class="map-ring r2"></div>
+              <div class="map-ring r3"></div>
+              <div class="map-pin">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="map-label-card">
+                <strong>La Kasita Rep. Colombia</strong>
+                <span>Plaza Argentina · Av. Rep. Colombia</span>
+              </div>
+            </div>
+          </div>
+
+          <a href="https://maps.google.com/?q=Plaza+Argentina+Av+República+de+Colombia+Santo+Domingo+República+Dominicana" target="_blank" rel="noopener" class="btn btn-primary">
+            <i class="fas fa-location-arrow"></i> Cómo Llegar
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       CONTACTO / PEDIDOS
+  ════════════════════════════════════════ -->
+  <section class="contact" id="contacto">
+    <div class="contact-bg" aria-hidden="true"></div>
+    <div class="container">
+
+      <div class="contact-inner reveal-up">
+        <div class="section-label white">Estamos a un mensaje de distancia</div>
+        <h2 class="section-title white">¿Listo para<br/><em>ordenar?</em></h2>
+        <p class="contact-sub">
+          Haz tu pedido directamente por WhatsApp. Atención rápida, personalizada<br/>
+          y con la garantía de que tu burger llega perfecta.
+        </p>
+
+        <div class="contact-methods">
+          <a href="https://wa.me/18298253035?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" target="_blank" class="contact-method wa">
+            <i class="fab fa-whatsapp"></i>
+            <div>
+              <strong>WhatsApp</strong>
+              <span>829-825-3035</span>
+            </div>
+          </a>
+          <a href="https://maps.google.com/?q=Plaza+Argentina+Av+República+de+Colombia+Santo+Domingo+República+Dominicana" target="_blank" rel="noopener" class="contact-method maps">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Visítanos</strong>
+              <span>Plaza Argentina, Av. Rep. Colombia</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="contact-wa-cta">
+          <a href="https://wa.me/18298253035?text=Hola%2C%20quiero%20hacer%20un%20pedido%20%F0%9F%94%A5" target="_blank" class="btn btn-primary btn-xl">
+            <i class="fab fa-whatsapp"></i>
+            Ordenar Ahora — 829-825-3035
+          </a>
+          <p class="wa-note">Respuesta inmediata · Sin comisiones · Pedido personalizado</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-la">LA</span>
+            <span class="logo-kasita">KASITA</span>
+          </div>
+          <p class="footer-tagline">HANDCRAFTED BURGERS & FRIES</p>
+          <p class="footer-desc">Santo Domingo's finest artisan burgers. Elaboradas con pasión, servidas con orgullo.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Menú</h4>
+          <ul class="footer-links">
+            <li><a href="#menu">Burgers</a></li>
+            <li><a href="#menu">Papas Fritas</a></li>
+            <li><a href="#menu">Combos</a></li>
+            <li><a href="#premium">Ediciones Limitadas</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Horario</h4>
+          <ul class="footer-links">
+            <li>Lunes: Cerrado</li>
+            <li>Mar – Vie: 12PM – 10PM</li>
+            <li>Sáb – Dom: 12PM – 10PM</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-title">Síguenos</h4>
+          <div class="social-links">
+            <a href="https://www.instagram.com/lakasitacolombia?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-link" aria-label="Instagram" title="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook" title="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.tiktok.com/@lakasitacolombia?is_from_webapp=1&sender_device=pc" class="social-link" aria-label="TikTok" title="TikTok">
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a href="https://wa.me/18298253035" target="_blank" class="social-link wa" aria-label="WhatsApp">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+          <p class="footer-phone">
+            <i class="fas fa-phone"></i>
+            <a href="https://wa.me/18298253035">829-825-3035</a>
+          </p>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="footerYear"></span> La Kasita Rep. Colombia · Todos los derechos reservados</p>
+        <p class="footer-made">Handcrafted in Santo Domingo, RD 🇩🇴</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
